@@ -7,7 +7,7 @@ All resources are included on the website's [listing page](https://nceas.github.
 Each catalog item should be added as a "blog post" following these steps:
 
 1. create a new subdirectory inside the `materials/` folder; name it using the convention, `TEAMACRONYM-short-name` (e.g. `MEDS-shiny` / `LH-shiny` / `LTER-shiny`); the name of this folder will become the slug for the published page (e.g. <https://nceas.github.io/course-catalog/materials/MEDS-shiny/>
-2. add a file named, `index.qmd` to your new subdirectory (whatever content added here will be visible on your material's page); the YAML and contents of your `index.qmd` file should look similar to this (see the resulting [rendered page](https://nceas.github.io/course-catalog/posts/MEDS-shiny/)):
+2. add a file named, `index.qmd`, to your new subdirectory (whatever content added here will be visible on your material's page); the YAML and contents of your `index.qmd` file should look similar to this (see the resulting [rendered page](https://nceas.github.io/course-catalog/posts/MEDS-shiny/)):
 
 ```
 ---
