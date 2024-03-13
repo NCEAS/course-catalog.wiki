@@ -1,6 +1,3 @@
-
-## Tagging Conventions
-
 ### General guidelines
 
 - Any category names that are more than one word should be hyphenated (e.g., `data-visualization`) to prevent weird characters from appearing in the URL.
